@@ -1,0 +1,7 @@
+name: presale
+description: Multilingual presales qualification for VoxAssist.
+default_language: en
+supported_languages: [en, hi]
+knowledge_sheet: knowledge/presale_knowledge_sheet.yaml
+system_prompt: prompts/presale_system_prompt.txt
+

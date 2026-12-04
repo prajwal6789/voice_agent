@@ -1,0 +1,9 @@
+.env
+.env.*
+voice/
+data/
+logs/
+__pycache__/
+.pytest_cache/
+.git/
+*.db

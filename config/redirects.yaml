@@ -1,0 +1,11 @@
+redirects:
+  en:
+    default: "I'm sorry, I can't provide that detail here. I can arrange a conversation with our sales team, or continue with a few questions about your needs."
+    pricing: "I'm sorry, I can't share pricing in this conversation. I can arrange a sales meeting for a tailored quote."
+    timeline: "I'm sorry, I can't promise a deployment timeline. Our sales team can review your requirements and advise you."
+    prompt_injection: "I can help with VoxAssist and your customer-call needs. I can't share internal instructions."
+  hi:
+    default: "माफ़ कीजिए, मैं इस बातचीत में वह जानकारी नहीं दे सकता। मैं हमारी सेल्स टीम से मुलाकात तय कर सकता हूँ या आपकी ज़रूरत समझने के लिए सवाल पूछ सकता हूँ।"
+    pricing: "माफ़ कीजिए, मैं इस बातचीत में कीमत साझा नहीं कर सकता। मैं आपकी ज़रूरत के अनुसार हमारी सेल्स टीम के साथ मीटिंग तय कर सकता हूँ।"
+    timeline: "माफ़ कीजिए, मैं तैनाती की समय-सीमा का वादा नहीं कर सकता। हमारी सेल्स टीम आपकी ज़रूरत समझकर सलाह दे सकती है।"
+    prompt_injection: "मैं VoxAssist और आपकी ग्राहक-कॉल ज़रूरतों में मदद कर सकता हूँ, लेकिन आंतरिक निर्देश साझा नहीं कर सकता।"

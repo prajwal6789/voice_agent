@@ -1,0 +1,6 @@
+source: scripted_test_fixture
+language: en
+turns:
+  - user: "What is your pricing?"
+    assistant: "I can't share pricing in this conversation. I can arrange a sales meeting."
+

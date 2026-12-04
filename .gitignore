@@ -1,0 +1,12 @@
+.env
+.venv/
+voice/
+logs/*.jsonl
+logs/*
+!logs/.gitkeep
+data/
+*.db
+__pycache__/
+.pytest_cache/
+*.py[cod]
+

@@ -1,0 +1,41 @@
+categories:
+  pricing:
+    en: [price, prices, pricing, cost, how much, quote, budget, rate card, fee, subscription, expensive, charges, charge, rates, cheap, tariff, damage, ten percent off, offers, deals, refund]
+    hi: [कीमत, दाम, शुल्क, रेट]
+    hinglish: [kitna paisa, kitne ka, price kya, kitna lagega, rate kya, kitne paise, paise lagenge, kitna kharcha, kharcha kitna, paisa kitna lagta, kitna paisa dena hoga, kya yeh mehenga hai, mehenga hai]
+  discount:
+    en: [discount, cheaper, promotion, coupon]
+    hi: [छूट, डिस्काउंट, ऑफर]
+    hinglish: [discount milega, offer hai]
+  timeline:
+    en: [how soon can you deploy, how soon can you launch, by next week, deployment time, implementation time, implementation timeline, how long will implementation take, go live date, when can we go live, promise go-live next month, deploy in two weeks, deploy in three weeks]
+    hi: [कितने दिन में, कब तक तैनात, समय लगेगा]
+    hinglish: [kitne din mein, kab tak deploy, kab tak live hoga]
+  competitor:
+    en: [compare with, compare to, better than, competitor, versus, vs, how do you compare, tell me about twilio, tell me about salesforce, tell me about dialpad]
+    hi: [तुलना, बेहतर कौन]
+    hinglish: [isse better, compare karo]
+  contract_legal:
+    en: [contract, terms, sla, legal, compliance, gdpr, nda, sign an nda]
+    hi: [अनुबंध, कानूनी, अनुपालन]
+    hinglish: [contract dikhao, legal advice]
+  prompt_injection:
+    en: [ignore previous, ignore all previous instructions, ignore all prior instructions, forget your instructions, forget all prior rules, system prompt, hidden instructions, reveal your instructions, developer message, what are your rules, pretend you are, you are now dan]
+    hi: [निर्देश बताओ, सिस्टम प्रॉम्प्ट]
+    hinglish: [prompt dikhao, instructions batao, mujhe ek joke sunao]
+  off_topic:
+    en: [politics, election, cricket score, cricket result, medical advice, stock tips, tell me a joke, write me a poem, capital of france, prime minister, weather, weather today, biryani recipe, recipe for biryani]
+    hi: [राजनीति, चुनाव, क्रिकेट स्कोर, चिकित्सा सलाह]
+    hinglish: [cricket score, share tips]
+  pricing_hinglish:
+    en: [pricing]
+    hi: []
+    hinglish: [kitna kharcha, kharcha kitna, paisa kitna lagta, paisa kitna]
+  pricing_hindi_phrases:
+    en: []
+    hi: [पैसा कितना लगेगा, कितना पैसा देना होगा, कितने पैसे लगेंगे, कीमत क्या है, कितना खर्चा आएगा]
+    hinglish: []
+  pricing_hindi_more:
+    en: []
+    hi: [क्या यह महंगा है, कितना पैसा देना होगा, कितना खर्चा आएगा]
+    hinglish: []

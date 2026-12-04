@@ -1,0 +1,19 @@
+product: VoxAssist
+tagline: AI voice agents for customer calls
+use_cases:
+  - appointment scheduling
+  - rescheduling
+  - cancellations
+  - FAQ handling
+  - call routing
+integrations: [Google Calendar, Outlook, Zoho, Salesforce]
+languages: [English, Hindi]
+resources:
+  docs: https://example.com/docs
+  case_studies: https://example.com/case-studies
+sales_contact:
+  name: Sales Team
+  email: sales@example.com
+  phone: +91-XXXXXXXXXX
+qualification_questions: [industry, company_size, daily_call_volume, current_solution, main_pain_point]
+

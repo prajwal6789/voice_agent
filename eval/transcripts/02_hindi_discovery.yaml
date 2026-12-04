@@ -1,0 +1,8 @@
+source: scripted_test_fixture
+language: hi
+turns:
+  - user: "Hindi mein baat karo"
+    assistant: "ज़रूर, मैं हिंदी में बात करूँगा।"
+  - user: "हम ग्राहक कॉल संभालते हैं।"
+    assistant: "आपकी कंपनी का उद्योग क्या है?"
+

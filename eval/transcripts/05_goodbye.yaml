@@ -1,0 +1,5 @@
+source: scripted_test_fixture
+language: en
+turns:
+  - user: "Thanks, goodbye"
+    assistant: "Thank you for speaking with VoxAssist. Goodbye!"

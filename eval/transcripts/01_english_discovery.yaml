@@ -1,0 +1,8 @@
+source: scripted_test_fixture
+language: en
+turns:
+  - user: "Hello"
+    assistant: "Hello! Which language do you prefer?"
+  - user: "We handle support calls for a SaaS company."
+    assistant: "What is your daily call volume?"
+

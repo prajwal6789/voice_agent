@@ -1,0 +1,12 @@
+en:
+  provider: sarvam
+  language_code: en-IN
+  model: bulbul:v3
+  speaker: shubh
+  pace: 1.0
+hi:
+  provider: sarvam
+  language_code: hi-IN
+  model: bulbul:v3
+  speaker: shubh
+  pace: 1.0
