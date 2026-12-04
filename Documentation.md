@@ -1,6 +1,14 @@
 # VoxAssist Project Documentation and Implementation Guide
 
-Companion to `IMPLEMENTATION_PLAN.md`. That file says *what and why*; this one says *exactly what to build, in which file, in what order*.
+## Current project status
+
+This repository contains the VoxAssist multilingual presale voicebot implementation. The runnable worker is `python -m src.main console` after installing `requirements.txt` and configuring a local `.env` from `.env.example`.
+
+The current implementation includes LiveKit session wiring, Sarvam STT/TTS, OpenAI or Anthropic LLM selection, English/Hindi switching, deterministic input/output scope controls, presales tools, SQLite persistence, structured logging, evaluation scripts, and Docker support. Run `python -m pytest -q`, `python -m eval.scope_eval`, and `python -m eval.language_eval` for the local verification suite.
+
+The remaining production validation items are live provider p50/p95 latency, multi-session soak testing, and provider-specific fallback drills. Do not commit `.env`, generated logs, databases, virtual environments, caches, or raw personal audio.
+
+The sections below preserve the detailed implementation guide and file-by-file rationale used to build the project.
 
 > **Verify against current docs.** Code below is a skeleton showing the intended shape. LiveKit Agents and the provider plugins change often. Before each step, check https://docs.livekit.io/agents/ and the plugin pages, and pin the versions you end up using. Anything marked `# VERIFY` is a signature I'm not certain about.
 
